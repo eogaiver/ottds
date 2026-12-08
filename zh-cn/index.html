@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OTTDS - Netflix / Disney+ 双语字幕插件（韩中双字幕、拼音、韩语发音）</title>
+<meta name="description" content="免费 Chrome 插件：在 Netflix、Disney+、TVING、Wavve、Coupang Play 上同时显示三行字幕——原文、翻译、发音（拼音 / 韩语罗马音）。边看韩剧边学韩语。">
+<link rel="canonical" href="https://eogaiver.github.io/ottds/zh-cn/">
+<link rel="alternate" hreflang="en" href="https://eogaiver.github.io/ottds/">
+<link rel="alternate" hreflang="ko" href="https://eogaiver.github.io/ottds/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://eogaiver.github.io/ottds/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://eogaiver.github.io/ottds/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://eogaiver.github.io/ottds/ja/">
+<link rel="alternate" hreflang="x-default" href="https://eogaiver.github.io/ottds/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OTTDS - Netflix / Disney+ 双语字幕（三行字幕）">
+<meta property="og:description" content="原文 + 翻译 + 发音同屏显示。免费 Chrome 插件。">
+<meta property="og:image" content="https://eogaiver.github.io/ottds/img/og.png">
+<meta property="og:url" content="https://eogaiver.github.io/ottds/zh-cn/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OTTDS",
+  "alternateName": "OTTDS 双语字幕",
+  "applicationCategory": "BrowserApplication",
+  "operatingSystem": "Google Chrome (Windows, macOS, Linux, ChromeOS)",
+  "description": "在 Netflix、Disney+、TVING、Wavve、Coupang Play 上同时显示原文字幕、翻译字幕和发音（拼音 / 罗马音）的 Chrome 插件。",
+  "url": "https://eogaiver.github.io/ottds/zh-cn/",
+  "downloadUrl": "https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj",
+  "image": "https://eogaiver.github.io/ottds/img/og.png",
+  "inLanguage": "zh-Hans",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Netflix 怎么同时显示两种字幕（双语字幕）？",
+      "acceptedAnswer": { "@type": "Answer", "text": "在 Chrome 安装免费插件 OTTDS，打开 Netflix 视频，原文字幕、翻译字幕和发音会以三行显示在画面上。Netflix 有对应语言的官方字幕时直接使用，没有时自动翻译。" } },
+    { "@type": "Question", "name": "看韩剧时能同时显示韩语和中文字幕吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "可以。在 OTTDS 设置中把原文设为韩语、翻译设为中文，第 3 行可以显示韩语罗马音（发音）。" } },
+    { "@type": "Question", "name": "TVING、Wavve、Coupang Play 能用双语字幕吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "可以。OTTDS 除了 Netflix 和 Disney+，还支持韩国的 TVING、Wavve、Coupang Play。" } },
+    { "@type": "Question", "name": "电脑 Chrome 上 Disney+ 怎么倍速播放？",
+      "acceptedAnswer": { "@type": "Answer", "text": "安装 OTTDS 后，Disney+ 视频右上角会出现 ⏩ 按钮，可以选择 1.0 / 1.25 / 1.5 / 2.0 倍速，字幕仍然同步。" } },
+    { "@type": "Question", "name": "OTTDS 免费吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "免费。默认使用免费的 Google 翻译，也可以用自己的 DeepL / Papago API 密钥。" } }
+  ]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../img/icon128.png" alt="OTTDS 图标"><a class="brand" href="./">OTTDS</a>
+  <nav class="langs" aria-label="语言">
+    <a href="../">English</a><a href="../ko/">한국어</a><a href="./" aria-current="page">简体中文</a><a href="../zh-tw/">繁體中文</a><a href="../ja/">日本語</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+  <h1>Netflix、Disney+、韩国 OTT 双语字幕<br>一屏三行字幕</h1>
+  <p class="lead">OTTDS 是一款免费的 Chrome 插件，可同时显示<b>原文字幕</b>、<b>翻译字幕</b>和<b>发音</b>（拼音、韩语罗马音）。边看韩剧边学韩语、学中文。</p>
+  <a class="btn" href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj?utm_source=website">免费添加到 Chrome</a>
+  <div class="note">支持 Netflix · Disney+ · TVING · Wavve · Coupang Play（电脑版 Chrome）</div>
+  <img class="shot" src="../img/zh_CN/hero.png" width="1280" height="800" alt="视频上同时显示韩语、中文和发音三行字幕">
+</div>
+
+<section>
+  <h2>显示效果</h2>
+  <div class="lines">
+    <div class="l1">우리 내일 같이 갈래?</div>
+    <div class="l2">我们明天一起去吗？</div>
+    <div class="l3">uri naeil gachi gallae?</div>
+    <small>第 1 行原文 · 第 2 行翻译 · 第 3 行发音或第三种语言</small>
+  </div>
+</section>
+
+<section>
+  <h2>主要功能</h2>
+  <ul class="feat">
+    <li><b>三行字幕</b>：原文 + 翻译 + 发音（中文拼音、韩语罗马音）或第三种语言</li>
+    <li><b>优先使用官方字幕</b>：平台有对应语言字幕时直接使用，没有时自动翻译</li>
+    <li><b>无需等待</b>：提前翻译即将出现的字幕，原文和翻译同时显示</li>
+    <li><b>翻译引擎</b>：Google 翻译（默认，免费）、DeepL / Papago（自备 API 密钥）、Chrome 内置翻译</li>
+    <li><b>Disney+ 倍速</b>：视频上的 ⏩ 按钮可选 1.0 / 1.25 / 1.5 / 2.0 倍，字幕依然同步</li>
+    <li>可调整字体大小、颜色、位置、行顺序和字幕同步</li>
+    <li>开关按钮，快捷键 <b>Ctrl+Shift+S</b></li>
+    <li>不收集个人信息，只把字幕文字发送给翻译服务</li>
+  </ul>
+  <img class="shot" src="../img/zh_CN/speed.png" width="1280" height="800" alt="Disney+ 倍速按钮" loading="lazy">
+</section>
+
+<section>
+  <h2>支持的平台</h2>
+  <table>
+    <tr><th>平台</th><th>双语 / 三行字幕</th><th>说明</th></tr>
+    <tr><td>Netflix</td><td>支持</td><td>有官方中文字幕时直接使用</td></tr>
+    <tr><td>Disney+</td><td>支持</td><td>另有倍速播放（1.0–2.0 倍）</td></tr>
+    <tr><td>TVING</td><td>支持</td><td>韩国平台</td></tr>
+    <tr><td>Wavve</td><td>支持</td><td>韩国平台</td></tr>
+    <tr><td>Coupang Play</td><td>支持</td><td>韩国平台</td></tr>
+  </table>
+  <img class="shot" src="../img/zh_CN/sites.png" width="1280" height="800" alt="OTTDS 支持的平台" loading="lazy">
+</section>
+
+<section>
+  <h2>使用方法</h2>
+  <ol>
+    <li>点击<a href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj?utm_source=website">添加到 Chrome</a>。</li>
+    <li>在 Netflix、Disney+、TVING、Wavve、Coupang Play 打开视频，字幕会自动变成三行。</li>
+    <li>点击工具栏中的 OTTDS 图标，选择语言和第 3 行的显示方式。</li>
+  </ol>
+  <img class="shot" src="../img/zh_CN/settings.png" width="1280" height="800" alt="OTTDS 设置面板" loading="lazy">
+</section>
+
+<section class="faq">
+  <h2>常见问题</h2>
+  <h3>Netflix 怎么同时显示两种字幕？</h3>
+  <p>安装 OTTDS 后打开 Netflix 视频，原文字幕、翻译字幕和发音会以三行显示。Netflix 有对应语言的官方字幕时直接使用，没有时自动翻译。</p>
+  <h3>看韩剧时能同时显示韩语和中文字幕吗？</h3>
+  <p>可以。把原文设为韩语、翻译设为中文即可。第 3 行可以显示韩语发音（罗马音）。</p>
+  <h3>学中文的人能显示拼音吗？</h3>
+  <p>可以。翻译语言选中文，第 3 行选"发音"，中文下面就会显示拼音。</p>
+  <h3>TVING、Wavve、Coupang Play 能用吗？</h3>
+  <p>可以，和 Netflix、Disney+ 一样支持。</p>
+  <h3>Disney+ 怎么倍速播放？</h3>
+  <p>把鼠标移到视频上，点击右上角的 ⏩ 按钮，或者在设置面板中选择。可选 1.0、1.25、1.5、2.0 倍。</p>
+  <h3>免费吗？</h3>
+  <p>免费。默认使用免费的 Google 翻译。DeepL、Papago 需要自己的 API 密钥。</p>
+  <h3>手机、平板或电视能用吗？</h3>
+  <p>不能。OTTDS 是 Chrome 插件，只能在电脑的 Chrome 上使用。</p>
+  <h3>会收集个人信息吗？</h3>
+  <p>不会。只把字幕文字发送给你选择的翻译服务。<a href="https://script.google.com/macros/s/AKfycbyfYxz-R-JlG9VnZ1jcZiFfy5YO40oSdW1W1pned0Hx0KRM9tM0H0zLosMgVe8bHaA_/exec?page=privacy">隐私政策</a></p>
+</section>
+
+<p style="text-align:center"><a class="btn" href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj?utm_source=website">添加 OTTDS 到 Chrome</a></p>
+</main>
+
+<footer><div class="wrap">
+  OTTDS 是个人开发的项目，与 Netflix、Disney+、TVING、Wavve、Coupang Play 无关。
+  · <a href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj/reviews?utm_source=website">给个好评</a>
+</div></footer>
+</body>
+</html>

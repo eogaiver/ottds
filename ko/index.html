@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OTTDS - 넷플릭스·디즈니플러스·티빙 이중 자막 (한중·한영 자막 동시에, 병음)</title>
+<meta name="description" content="넷플릭스, 디즈니플러스, 티빙, 웨이브, 쿠팡플레이에서 원문 자막·번역 자막·발음(중국어 병음)을 3줄로 함께 보여 주는 무료 크롬 확장 프로그램. 드라마 보면서 중국어·영어·일본어 공부.">
+<link rel="canonical" href="https://eogaiver.github.io/ottds/ko/">
+<link rel="alternate" hreflang="en" href="https://eogaiver.github.io/ottds/">
+<link rel="alternate" hreflang="ko" href="https://eogaiver.github.io/ottds/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://eogaiver.github.io/ottds/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://eogaiver.github.io/ottds/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://eogaiver.github.io/ottds/ja/">
+<link rel="alternate" hreflang="x-default" href="https://eogaiver.github.io/ottds/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OTTDS - 넷플릭스·디즈니플러스 이중 자막 (3줄 자막, 병음)">
+<meta property="og:description" content="원문 + 번역 + 발음을 한 화면에. 무료 크롬 확장 프로그램.">
+<meta property="og:image" content="https://eogaiver.github.io/ottds/img/og.png">
+<meta property="og:url" content="https://eogaiver.github.io/ottds/ko/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OTTDS",
+  "alternateName": "OTTDS 이중 자막",
+  "applicationCategory": "BrowserApplication",
+  "operatingSystem": "Google Chrome (Windows, macOS, Linux, ChromeOS)",
+  "description": "넷플릭스, 디즈니플러스, 티빙, 웨이브, 쿠팡플레이에서 원문 자막, 번역 자막, 발음(중국어 병음 등)을 동시에 보여 주는 크롬 확장 프로그램.",
+  "url": "https://eogaiver.github.io/ottds/ko/",
+  "downloadUrl": "https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj",
+  "image": "https://eogaiver.github.io/ottds/img/og.png",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "넷플릭스에서 자막 두 개를 동시에 보려면 어떻게 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "무료 크롬 확장 프로그램 OTTDS를 설치하고 넷플릭스 영상을 열면 원문 자막, 번역 자막, 발음이 영상 위에 3줄로 함께 나옵니다. 넷플릭스에 해당 언어 자막이 있으면 공식 자막을 쓰고, 없으면 자동 번역합니다." } },
+    { "@type": "Question", "name": "넷플릭스에서 한국어 자막과 중국어 자막을 같이 볼 수 있나요? 병음도 나오나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. OTTDS 설정에서 원본 언어를 한국어, 번역 언어를 중국어, 3번째 줄을 '발음'으로 고르면 한국어 / 중국어 / 중국어 병음이 3줄로 나옵니다." } },
+    { "@type": "Question", "name": "티빙, 웨이브, 쿠팡플레이에서도 이중 자막을 볼 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. OTTDS는 넷플릭스, 디즈니플러스와 함께 티빙, 웨이브, 쿠팡플레이를 지원합니다." } },
+    { "@type": "Question", "name": "PC 크롬에서 디즈니플러스 배속(재생 속도)을 바꾸는 방법은?",
+      "acceptedAnswer": { "@type": "Answer", "text": "OTTDS를 설치하면 디즈니플러스 영상 오른쪽 위에 ⏩ 버튼이 생겨 1.0 / 1.25 / 1.5 / 2.0배를 고를 수 있습니다. 빠르게 봐도 자막이 영상과 맞게 따라갑니다." } },
+    { "@type": "Question", "name": "OTTDS는 무료인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네, 무료입니다. 기본으로 무료 Google 번역을 쓰고, DeepL·Papago는 본인 API 키로 쓸 수 있습니다." } }
+  ]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../img/icon128.png" alt="OTTDS 아이콘"><a class="brand" href="./">OTTDS</a>
+  <nav class="langs" aria-label="언어">
+    <a href="../">English</a><a href="./" aria-current="page">한국어</a><a href="../zh-cn/">简体中文</a><a href="../zh-tw/">繁體中文</a><a href="../ja/">日本語</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+  <h1>넷플릭스·디즈니플러스·티빙 이중 자막<br>한 화면에 자막 3줄</h1>
+  <p class="lead">OTTDS는 <b>원문 자막</b>, <b>번역 자막</b>, <b>발음</b>(중국어 병음 등)을 함께 보여 주는 무료 크롬 확장 프로그램입니다. 드라마와 영화를 보면서 중국어·영어·일본어를 공부해 보세요.</p>
+  <a class="btn" href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj?utm_source=website">크롬에 무료로 추가</a>
+  <div class="note">넷플릭스 · 디즈니플러스 · 티빙 · 웨이브 · 쿠팡플레이 지원 (PC 크롬)</div>
+  <img class="shot" src="../img/ko/hero.png" width="1280" height="800" alt="영상 위에 한국어, 중국어, 병음 자막이 3줄로 나온 화면">
+</div>
+
+<section>
+  <h2>이렇게 보입니다</h2>
+  <div class="lines">
+    <div class="l1">우리 내일 같이 갈래?</div>
+    <div class="l2">我们明天一起去吗？</div>
+    <div class="l3">wǒmen míngtiān yìqǐ qù ma?</div>
+    <small>1번째 줄 원문 · 2번째 줄 번역 · 3번째 줄 발음 또는 다른 언어</small>
+  </div>
+</section>
+
+<section>
+  <h2>주요 기능</h2>
+  <ul class="feat">
+    <li><b>자막 3줄</b>: 원문 + 번역 + 발음(중국어 병음, 일본어·영어 발음) 또는 3번째 언어</li>
+    <li><b>공식 자막 우선</b>: OTT에 해당 언어 자막이 있으면 그대로 쓰고, 없으면 자동 번역</li>
+    <li><b>기다림 없음</b>: 곧 나올 자막을 미리 번역해 두어서 원문과 번역이 같이 뜹니다</li>
+    <li><b>번역 엔진</b>: Google 번역(기본, 무료), DeepL·Papago(본인 API 키), 크롬 내장 번역</li>
+    <li><b>디즈니플러스 배속</b>: 영상 위 ⏩ 버튼으로 1.0 / 1.25 / 1.5 / 2.0배. 빠르게 봐도 자막이 맞습니다</li>
+    <li>글자 크기, 색, 위치, 줄 순서, 자막 싱크 조절</li>
+    <li>켜기/끄기 스위치, 단축키 <b>Ctrl+Shift+S</b></li>
+    <li>개인정보를 수집하지 않습니다. 번역을 위해 자막 문장만 번역 서비스로 보냅니다</li>
+  </ul>
+  <img class="shot" src="../img/ko/speed.png" width="1280" height="800" alt="디즈니플러스 재생 속도 버튼" loading="lazy">
+</section>
+
+<section>
+  <h2>지원하는 서비스</h2>
+  <table>
+    <tr><th>서비스</th><th>이중·3중 자막</th><th>참고</th></tr>
+    <tr><td>넷플릭스</td><td>지원</td><td>넷플릭스에 번역 언어 자막이 있으면 공식 자막 사용</td></tr>
+    <tr><td>디즈니플러스</td><td>지원</td><td>재생 속도 조절(1.0~2.0배)도 가능</td></tr>
+    <tr><td>티빙</td><td>지원</td><td></td></tr>
+    <tr><td>웨이브</td><td>지원</td><td></td></tr>
+    <tr><td>쿠팡플레이</td><td>지원</td><td></td></tr>
+  </table>
+  <img class="shot" src="../img/ko/sites.png" width="1280" height="800" alt="OTTDS가 지원하는 OTT 서비스" loading="lazy">
+</section>
+
+<section>
+  <h2>사용 방법</h2>
+  <ol>
+    <li><a href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj?utm_source=website">크롬에 추가</a>를 누릅니다.</li>
+    <li>넷플릭스, 디즈니플러스, 티빙, 웨이브, 쿠팡플레이에서 영상을 열면 자막이 자동으로 3줄로 바뀝니다.</li>
+    <li>툴바의 OTTDS 아이콘을 눌러 언어와 3번째 줄 표시 방식을 고릅니다.</li>
+  </ol>
+  <img class="shot" src="../img/ko/settings.png" width="1280" height="800" alt="OTTDS 설정 창" loading="lazy">
+</section>
+
+<section class="faq">
+  <h2>자주 묻는 질문</h2>
+  <h3>넷플릭스에서 자막 두 개를 동시에 보려면 어떻게 하나요?</h3>
+  <p>OTTDS를 설치하고 넷플릭스 영상을 열면 원문 자막, 번역 자막, 발음이 영상 위에 3줄로 함께 나옵니다. 넷플릭스에 해당 언어 자막이 있으면 공식 자막을, 없으면 자동 번역을 씁니다.</p>
+  <h3>한국어 자막과 중국어 자막을 같이 볼 수 있나요? 병음도 나오나요?</h3>
+  <p>네. 설정에서 원본 언어를 한국어, 번역 언어를 중국어, 3번째 줄을 "발음"으로 고르면 한국어 / 중국어 / 병음이 3줄로 나옵니다.</p>
+  <h3>한국어와 영어 자막을 같이 볼 수도 있나요?</h3>
+  <p>네. 번역 언어를 영어로 고르면 됩니다. 3번째 줄에는 영어 발음을 한글로 보여 주거나 다른 언어를 보여 줄 수 있습니다.</p>
+  <h3>티빙, 웨이브, 쿠팡플레이에서도 되나요?</h3>
+  <p>네. 넷플릭스, 디즈니플러스와 함께 지원합니다.</p>
+  <h3>PC 크롬에서 디즈니플러스 배속은 어떻게 바꾸나요?</h3>
+  <p>영상 위에 마우스를 올리면 오른쪽 위에 ⏩ 버튼이 나타납니다. 눌러서 1.0 / 1.25 / 1.5 / 2.0배를 고르거나, 설정 창에서 고를 수 있습니다.</p>
+  <h3>무료인가요?</h3>
+  <p>네. 기본으로 무료 Google 번역을 씁니다. DeepL·Papago는 본인 API 키가 필요합니다.</p>
+  <h3>휴대폰이나 TV 앱에서도 되나요?</h3>
+  <p>아니요. 크롬 확장 프로그램이라 컴퓨터의 크롬에서만 동작합니다.</p>
+  <h3>개인정보를 가져가나요?</h3>
+  <p>개인정보는 수집하지 않습니다. 번역을 위해 자막 문장만 고른 번역 서비스로 보냅니다. <a href="https://script.google.com/macros/s/AKfycbyfYxz-R-JlG9VnZ1jcZiFfy5YO40oSdW1W1pned0Hx0KRM9tM0H0zLosMgVe8bHaA_/exec?page=privacy">개인정보처리방침</a></p>
+</section>
+
+<p style="text-align:center"><a class="btn" href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj?utm_source=website">OTTDS 크롬에 추가</a></p>
+</main>
+
+<footer><div class="wrap">
+  OTTDS는 개인이 만든 프로그램이며 넷플릭스, 디즈니플러스, 티빙, 웨이브, 쿠팡플레이와 관련이 없습니다.
+  · <a href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj/reviews?utm_source=website">별점 남기기</a>
+</div></footer>
+</body>
+</html>
