@@ -35,3 +35,4 @@ th { background: #1a1b30; color: #fff; }
 .faq h3 { border-top: 1px solid #23243a; padding-top: 18px; }
 footer { border-top: 1px solid #23243a; margin-top: 30px; padding: 22px 0 40px; font-size: 13px; color: #889; }
 @media (max-width: 600px) { .hero h1 { font-size: 26px; } .lines { font-size: 16px; } }
+.free { display: inline-block; background: #17331f; color: #90ee90; border: 1px solid #2e6b43; padding: 6px 16px; border-radius: 999px; font-weight: 700; font-size: 16px; margin-bottom: 18px; }

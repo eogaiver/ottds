@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OTTDS - Netflix / Disney+ 双语字幕插件（韩中双字幕、拼音、韩语发音）</title>
+<title>OTTDS - Netflix / Disney+ 免费双语字幕插件（韩中双字幕、拼音、韩语发音）</title>
 <meta name="description" content="免费 Chrome 插件：在 Netflix、Disney+、TVING、Wavve、Coupang Play 上同时显示三行字幕——原文、翻译、发音（拼音 / 韩语罗马音）。边看韩剧边学韩语。">
 <link rel="canonical" href="https://eogaiver.github.io/ottds/zh-cn/">
 <link rel="alternate" hreflang="en" href="https://eogaiver.github.io/ottds/">
@@ -41,6 +41,8 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    { "@type": "Question", "name": "怎么和外国男朋友 / 女朋友一起看 Netflix，同时显示两种语言的字幕？",
+      "acceptedAnswer": { "@type": "Answer", "text": "安装免费 Chrome 插件 OTTDS，把原文设为一方的语言、翻译设为另一方的语言，两种语言的字幕会同时显示在画面上，不用暂停翻译就能一起看。支持 Netflix、Disney+、TVING、Wavve、Coupang Play。" } },
     { "@type": "Question", "name": "Netflix 怎么同时显示两种字幕（双语字幕）？",
       "acceptedAnswer": { "@type": "Answer", "text": "在 Chrome 安装免费插件 OTTDS，打开 Netflix 视频，原文字幕、翻译字幕和发音会以三行显示在画面上。Netflix 有对应语言的官方字幕时直接使用，没有时自动翻译。" } },
     { "@type": "Question", "name": "看韩剧时能同时显示韩语和中文字幕吗？",
@@ -67,6 +69,7 @@
 <div class="hero">
   <h1>Netflix、Disney+、韩国 OTT 双语字幕<br>一屏三行字幕</h1>
   <p class="lead">OTTDS 是一款免费的 Chrome 插件，可同时显示<b>原文字幕</b>、<b>翻译字幕</b>和<b>发音</b>（拼音、韩语罗马音）。边看韩剧边学韩语、学中文。</p>
+  <div><span class="free">完全免费 · 无需注册 · 无广告</span></div>
   <a class="btn" href="https://chromewebstore.google.com/detail/hcagaocjjjelkfkellgnoemcahohjdbj?utm_source=website">免费添加到 Chrome</a>
   <div class="note">支持 Netflix · Disney+ · TVING · Wavve · Coupang Play（电脑版 Chrome）</div>
   <img class="shot" src="../img/zh_CN/hero.png" width="1280" height="800" alt="视频上同时显示韩语、中文和发音三行字幕">
@@ -82,9 +85,26 @@
   </div>
 </section>
 
+<section id="together">
+  <h2>和外国恋人、朋友一起看</h2>
+  <p>和说不同语言的恋人、伴侣或朋友一起看剧时，可以同时显示两种语言的字幕：第 1 行是对方的语言，第 2 行是你的语言。不用再暂停解释剧情。</p>
+  <ul class="feat">
+    <li><b>韩语 + 中文</b>：中韩情侣一起追韩剧</li>
+    <li><b>韩语 + 英语 / 日语</b>：跨国情侣、多语言家庭</li>
+    <li><b>英语 + 中文</b>：和家人一起看好莱坞电影</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Disney+ 倍速播放（1.25 / 1.5 / 2 倍）</h2>
+  <p>在电脑 Chrome 上看 Disney+ 时不太方便调倍速。安装 OTTDS 后，把鼠标移到视频上，右上角会出现 ⏩ 按钮，可直接选择 1.0 / 1.25 / 1.5 / 2.0 倍。倍速时三行字幕依然同步，选好的速度下次自动沿用，也可以在设置面板中选择。</p>
+  <img class="shot" src="../img/zh_CN/speed.png" width="1280" height="800" alt="Disney+ 倍速按钮" loading="lazy">
+</section>
+
 <section>
   <h2>主要功能</h2>
   <ul class="feat">
+    <li><b>完全免费</b>：不收费、不用注册、没有广告。（只有选择 DeepL / Papago 时才需要自己的 API 密钥）</li>
     <li><b>三行字幕</b>：原文 + 翻译 + 发音（中文拼音、韩语罗马音）或第三种语言</li>
     <li><b>优先使用官方字幕</b>：平台有对应语言字幕时直接使用，没有时自动翻译</li>
     <li><b>无需等待</b>：提前翻译即将出现的字幕，原文和翻译同时显示</li>
@@ -94,7 +114,6 @@
     <li>开关按钮，快捷键 <b>Ctrl+Shift+S</b></li>
     <li>不收集个人信息，只把字幕文字发送给翻译服务</li>
   </ul>
-  <img class="shot" src="../img/zh_CN/speed.png" width="1280" height="800" alt="Disney+ 倍速按钮" loading="lazy">
 </section>
 
 <section>
@@ -122,6 +141,8 @@
 
 <section class="faq">
   <h2>常见问题</h2>
+  <h3>怎么和外国男朋友 / 女朋友一起看 Netflix？</h3>
+  <p>在 OTTDS 中把原文设为对方的语言、翻译设为你的语言（反过来也可以），两个人就能同时看到各自语言的字幕。支持 Netflix、Disney+、TVING、Wavve、Coupang Play。</p>
   <h3>Netflix 怎么同时显示两种字幕？</h3>
   <p>安装 OTTDS 后打开 Netflix 视频，原文字幕、翻译字幕和发音会以三行显示。Netflix 有对应语言的官方字幕时直接使用，没有时自动翻译。</p>
   <h3>看韩剧时能同时显示韩语和中文字幕吗？</h3>
